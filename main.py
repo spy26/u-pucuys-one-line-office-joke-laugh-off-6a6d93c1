@@ -14,11 +14,13 @@ inside the text.
 import os
 import sys
 
-JOKE = (
+_JOKE_SETUP = (
     "I labelled my lunch 'MARIA'S \u2014 DO NOT TOUCH' so nobody would steal it; "
     "two years later Maria from accounting thanked me for guarding her lunch, "
-    "and left hers next to mine: 'Guard this one too.'"
 )
+_JOKE_PUNCHLINE = "and left hers next to mine: 'Guard this one too.'"
+
+JOKE = _JOKE_SETUP + _JOKE_PUNCHLINE
 
 
 def main() -> int:
